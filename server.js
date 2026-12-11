@@ -8,7 +8,7 @@ dotenv.config();
 console.log(
     "Gemini API Key Loaded:",
     Boolean(process.env.GEMINI_API_KEY)
-);
+); 
 
 const app = express();
 

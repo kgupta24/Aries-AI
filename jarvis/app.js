@@ -6,7 +6,7 @@ function speak(text) {
 
     const jarvisVoice = voices.find(voice =>
         voice.name.includes("Microsoft David")
-    );
+    ); 
 
     const text_speak = new SpeechSynthesisUtterance(text);
 

@@ -14,7 +14,7 @@ A responsive AI chatbot built using HTML, CSS, JavaScript, and Google Gemini API
 - HTML5
 - CSS3
 - JavaScript
-- Gemini API
+- Gemini API 
 - Web Speech API
 - Fetch API
 

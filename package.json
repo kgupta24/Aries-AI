@@ -8,14 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Srijanagr13/Web-Based-Chatbot.git"
+    "url": "git+https://github.com/kgupta24/Aries-AI.git"
   },
   "keywords": [],
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/Srijanagr13/Web-Based-Chatbot/issues"
+    "url": "https://github.com/kgupta24/Aries-AI/issues"
   },
-  "homepage": "https://github.com/Srijanagr13/Web-Based-Chatbot#readme",
+  "homepage": "https://github.com/kgupta24/Aries-AI.git#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
