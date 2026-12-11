@@ -25,4 +25,4 @@ A responsive AI chatbot built using HTML, CSS, JavaScript, and Google Gemini API
 4. Configure the Gemini API integration securely before using the chatbot.
 
 ## Author
-Srijan Agrawal
+Karan Gupta
